@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fix Claude iOS Session"
+  short_description: "Reset stale Claude iOS login state"
+  default_prompt: "Use $fix-claude-ios-session to prepare a Mac proxy for clearing stale Claude iOS session cookies."
